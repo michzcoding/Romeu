@@ -1,0 +1,14 @@
+ROMEU: RUMO A CASA - como abrir, testar e compilar
+===================================================
+
+ESTRUTURA DO PROJETO
+  main.py            codigo do jogo
+  requirements.txt   biblioteca usada (pygame-ce, o "import pygame" continua igual)
+  compilar.bat       compila tudo sozinho no Windows (duplo clique)
+  imagens/ e sons/   assets opcionais (o .exe procura ao lado dele)
+
+Trabalho acadêmico feito por Michelly Pedroso silva do trabalho de lógica de programação da UNINTER. 
+
+RU:5490513
+
+

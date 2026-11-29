@@ -1,0 +1,2 @@
+Opcional: coloque aqui "romeu.png" (imagem do Romeu, fundo transparente).
+Sem esse arquivo o jogo desenha o Romeu por codigo.
