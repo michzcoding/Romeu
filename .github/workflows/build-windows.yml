@@ -6,6 +6,9 @@ on:
 jobs:
   build:
     runs-on: windows-latest
+        defaults:
+      run:
+        working-directory: romeu_projeto
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,4 +24,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Romeu-Windows
-          path: dist
+path: romeu_projeto/dist
